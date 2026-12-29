@@ -13,7 +13,35 @@
 
 ## 👨‍💻 About Me
 
+<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding"/>
+
 I'm a **CSE student from Bangladesh 🇧🇩** who builds full-stack web apps and is now exploring Machine Learning and Deep Learning. My goal is to combine the two into smarter, data-driven applications.
+
+- 💻 **Frontend:** React, Next.js, TypeScript and Tailwind CSS
+- ⚙️ **Backend:** Node.js, Express, MongoDB and REST APIs
+- 🔐 **In my projects:** role-based authentication, Stripe payments and interactive maps
+- 🌱 **Learning now:** Python, Machine Learning, Deep Learning and TensorFlow
+
+<br clear="right"/>
+
+## 🔥 Current Mission
+
+| Area | What I'm exploring |
+| :--- | :--- |
+| 🌐 Full-Stack | MERN, Next.js, APIs and authentication |
+| 🤖 Machine Learning | Preprocessing, classification and regression |
+| 🧠 Deep Learning | Neural networks, activation functions and backpropagation |
+| 📊 Data Science | Data analysis, visualization and model evaluation |
+
+## 🗺️ My Roadmap
+
+```mermaid
+flowchart LR
+    A["🌐 Full-stack<br/>MERN and Next.js"] --> B["🐍 Python and data<br/>learning now"]
+    B --> C["🤖 Machine learning<br/>learning now"]
+    C --> D["🧠 Deep learning<br/>exploring"]
+    D --> E["🎯 Goal<br/>AI-powered web apps"]
+```
 
 ## 🚀 Featured Projects
 
@@ -50,6 +78,14 @@ AI healthcare project exploring symptom analysis, X-ray scanning and disease-ris
 </tr>
 </table>
 
+### 🔍 Project Highlights
+
+| Project | Problem area | Key features |
+| :--- | :--- | :--- |
+| 🏡 Housio | Finding and managing property | Advanced filtering, interactive map, role-based access, CRUD |
+| 🏥 Medicare Connect | Digital healthcare services | JWT authorization, API integration, Stripe payments, responsive UI |
+| 🤖 Medi Scan | AI in healthcare | Exploring symptom analysis, X-ray scanning, risk forecasting |
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -70,6 +106,12 @@ Epoch 2/∞  ▓▓▓▓▓░░░░░  "Okay, I think I get it..."
 Epoch 3/∞  ▓▓▓▓▓▓▓░░░  "Why is the loss NaN?"
 Status: still training. Coffee level: critical ☕
 ```
+
+## 😂 Developer Life
+
+<div align="center">
+<img width="100%" src="./developer-life.gif" alt="A robot writes code, squashes a bug, gets seven new bugs, debugs them and finally gets it working"/>
+</div>
 
 ## 📈 GitHub Activity
 
